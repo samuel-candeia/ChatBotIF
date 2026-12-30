@@ -1,0 +1,11 @@
+{
+  "dependencies": {
+    "@wppconnect-team/wppconnect": "^2.3.3",
+    "moment-timezone": "^0.5.45",
+    "mysql2": "^3.17.1",
+    "openai": "^4.78.1",
+    "puppeteer": "^21.3.8",
+    "qrcode-terminal": "^0.12.0",
+    "whatsapp-web.js": "^1.23.0"
+  }
+}
